@@ -1,0 +1,8 @@
+{
+  "verdict": "SAFE",
+  "sanitized_text": "string",
+  "detected_pii": [],
+  "flagged_category": "safe personal memory",
+  "confidence": 0.0011,
+  "latency_seconds": 5.2401
+}
